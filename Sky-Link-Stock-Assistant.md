@@ -1,8 +1,8 @@
-Stock Market Technical Support
+Sky-Link Stock Assistant Technical Support
 
-Contact number: +19853255359
+Contact number: +19115924523
 
-Contact email: pebblebibliographi@gmail.com
+Contact email: bhw6264@163.com
 
 User registration and use APP privacy agreement
 
