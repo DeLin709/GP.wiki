@@ -1,4 +1,4 @@
-ONBALL Stock Assistant Technical Support
+NorthwardStockInformation Technical Support
 
 Contact number: +19314508597
 
